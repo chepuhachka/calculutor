@@ -37,6 +37,7 @@
 *.exe
 *.out
 *.app
+/calculator
 
 # Build directories
 [Bb]uild/

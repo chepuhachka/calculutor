@@ -1,2 +1,3 @@
 #pragma once
-double calculate(double a, double b, char operation, bool error);
+
+double calculate(double a, double b, char op, bool& error);
