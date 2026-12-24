@@ -1,5 +1,6 @@
 #include <iomanip>
 #include <iostream>
+#include <limits>
 #include <string>
 #include <cmath>
 #include "operations.h"
@@ -27,6 +28,12 @@ double readnum()
                 continue;
             }
             double num = stod(text);
+
+            if (!isfinite(num))
+            {
+                cout << "Ошибка! Слишком большое число." << endl;
+                continue;
+            }
             return num;
         }
         else if (cmd == "b")
